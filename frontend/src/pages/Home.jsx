@@ -20,21 +20,27 @@ const Home = () => {
     const [isLoading, setIsLoading] = useState(true);
 
     useEffect(() => {
-        const timer = setTimeout(() => setIsLoading(false), 2000);
+        const timer = setTimeout(() => setIsLoading(false), 750);
         return () => clearTimeout(timer);
     }, []);
 
     if (isLoading) {
         return (
-            <div className="h-screen w-full bg-white dark:bg-black flex flex-col items-center justify-center">
+            <div
+                onClick={() => setIsLoading(false)}
+                className="h-screen w-full bg-white dark:bg-black flex flex-col items-center justify-center cursor-pointer"
+            >
                 <motion.div
                     initial={{ scale: 0.8, opacity: 0 }}
                     animate={{ scale: 1, opacity: 1 }}
+                    transition={{ type: 'spring', stiffness: 260, damping: 20 }}
                     className="text-6xl font-black tracking-tighter"
                 >
                     JK<span className="text-primary italic">.</span>
                 </motion.div>
-                <div className="mt-8 text-sm font-bold tracking-[0.3em] uppercase opacity-40">Loading Excellence</div>
+                <div className="mt-6 text-xs font-bold tracking-[0.3em] uppercase opacity-40">
+                    Loading Portfolio
+                </div>
             </div>
         );
     }
@@ -50,8 +56,6 @@ const Home = () => {
             <Navbar />
             <main className="space-y-4">
                 <Hero />
-                {/* We can hide other sections until they are redesigned for the bento layout if needed, 
-            but for now they will inherit the theme variables. */}
                 <section className="max-w-7xl mx-auto px-6 space-y-4 pb-32">
                     <About />
                     <Skills />

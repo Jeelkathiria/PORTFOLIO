@@ -32,9 +32,41 @@
   }
 
   body {
-    @apply bg-[var(--bg-primary)] text-[var(--text-primary)] overflow-x-hidden;
+    @apply bg-[var(--bg-primary)] text-[var(--text-primary)] overflow-x-clip;
     font-family: 'Inter', sans-serif;
   }
+}
+
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Horizontal CardDeck Scrollbar */
+.deck-scrollbar::-webkit-scrollbar {
+  height: 8px;
+}
+
+.deck-scrollbar::-webkit-scrollbar-track {
+  background: rgba(148, 163, 184, 0.15);
+  border-radius: 9999px;
+}
+
+.deck-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(59, 130, 246, 0.55);
+  border-radius: 9999px;
+}
+
+.deck-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(59, 130, 246, 0.85);
 }
 
 @layer components {

@@ -1,51 +1,42 @@
-# Professional Portfolio 2026 🚀
+# Jeel Kathiria — Interactive Developer Portfolio
 
-A premium, glossy, bento-style portfolio website built with the MERN stack, featuring high-end aesthetics, dark/light mode, and smooth animations.
+A modern, bento-styled developer portfolio built with **React**, **Tailwind CSS**, and **Framer Motion**, featuring tactile glassmorphism, dark/light theming, and interactive motion components.
 
-## 🎨 Design Philosophy
-- **Bento-Grid Layout**: Organized, modular interface for presenting content.
-- **Glossy Aesthetic**: Tactile glassmorphism, subtle micro-animations, and soft lighting.
-- **Dynamic Experience**: Real-time clock, interactive cards, and responsive design.
+## ✨ Interactive Features
+- **Arched Project CardDeck**: Horizontally scrollable, symmetrically fanned project cards (`DocuMind`, `ClientSync`, `CampusFix AI`, `Saturn Imports Store`, `BillMitra POS`) with click-to-focus, expandable detail modal, and a toggle to **Bento Grid** view.
+- **3D Flip-Card Technologies**: Filterable skill categories (`Languages`, `Frontend`, `Backend`, `Databases`, `Tools & DevOps`, `AI Technologies`, `Core Concepts`) where clicking any technology or category card expands and flips it in 3D to explain what it is and where it was applied.
+- **Spotlight Hero & Live Clock**: Pointer-tracking radial spotlight bento cards with a real-time ticking analog and digital clock for Mumbai, IN.
+- **Experience & Education Switcher**: Tabbed internship timeline (**Saturn Imports** & **Dhrishya Solutions**), academic profile (**K. J. Somaiya School of Engineering**, B.Tech. IT, CGPA 9.24/10), and hackathon achievements (**3rd Rank – GDG Hackathon**).
+- **Quick Contact & Resume**: One-click copy for email and phone with toast feedback, developer quote cycler, and direct PDF resume viewer (`/Jeel_Kathiria_2026.pdf`).
 
 ## 🛠️ Tech Stack
-- **Frontend**: React.js, Tailwind CSS, Framer Motion, Lucide Icons.
-- **Backend**: Node.js, Express.js (Ready for deployment).
-- **Database**: MongoDB (Local/Atlas).
-- **Styling**: Vanilla CSS + Tailwind layers for custom design tokens.
-
-## 📁 Key Features
-- 🌗 **Dual Theme**: Seamless Dark and Light mode switching.
-- 📱 **Responsive**: Mobile-first architecture.
-- 📄 **Resume Integration**: Direct PDF download.
-- 🖼️ **Bento Gallery**: Showcase of projects with live deployment links.
-- ✉️ **Contact System**: Sleek, minimalist contact form with toast notifications.
+- **Frontend**: React 18, Vite, React Router
+- **Styling**: Tailwind CSS, CSS3 3D transforms & custom design tokens
+- **Animations**: Framer Motion (`useScroll`, `useSpring`, `useTransform`, `AnimatePresence`, `layoutId`)
+- **Icons & Notifications**: Lucide React, React Hot Toast
 
 ## 🚀 Getting Started
 
-1. **Clone the repo**
+1. **Clone the repository**
    ```bash
    git clone https://github.com/Jeelkathiria/PORTFOLIO.git
+   cd PORTFOLIO/frontend
    ```
 
-2. **Setup Frontend**
+2. **Install dependencies & run dev server**
    ```bash
-   cd frontend
    npm install
    npm run dev
    ```
 
-3. **Setup Backend**
+3. **Build for production**
    ```bash
-   cd backend
-   npm install
-   # Create a .env file with your MONGO_URI and JWT_SECRET
-   npm run dev
+   npm run build
    ```
 
-## 📜 Deployment
-This project is pre-configured for **Vercel** (Frontend) and any Node.js hosting platform (Backend). Simply push to your repository and connect it to Vercel for automatic deployment.
+## 📦 Deployment
+Configured for **Vercel** via `frontend/vercel.json` SPA rewrites. Set the Vercel root directory to `frontend` and build command to `npm run build` (`dist` output).
 
 ---
-> "Focus on building scalable full-stack applications with clean architecture and impactful user experiences. I sweat the details so you don't have to."
 
-**Made with ❤️ by Jeel Kathiria**
+**Jeel Kathiria** • [GitHub](https://github.com/Jeelkathiria) • [LinkedIn](https://www.linkedin.com/in/jeel-kathiria-56786628a/) • jeelkathiriya10f@gmail.com
